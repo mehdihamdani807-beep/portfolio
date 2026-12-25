@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mehdi Hamdani | Développeur web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#home">Mehdi Hamdani</a>
+      <nav>
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#skills">Compétences</a></li>
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="split hero" id="home">
+        <div>
+          <h1>Mehdi Hamdani</h1>
+          <p class="role">Étudiant en développement web</p>
+          <p>
+            Je crée des sites web modernes et faciles à utiliser. Je développe
+            mes compétences en HTML et CSS à travers des projets pratiques.
+          </p>
+          <a class="btn" href="#contact">Me contacter</a>
+        </div>
+        <img src="image/hero.png" alt="Illustration d’un développeur web" />
+      </section>
+
+      <section class="split" id="about">
+        <img src="image/about.png" alt="Illustration de la section à propos" />
+        <div>
+          <h2>À propos</h2>
+          <p>
+            Motivé, sérieux et curieux, j’aime apprendre de nouvelles techniques
+            et relever des défis. Mon objectif est de devenir un développeur web
+            compétent et de réaliser des sites créatifs et professionnels.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Compétences</h2>
+        <ul class="skills-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </section>
+
+      <section id="projects">
+        <h2>Projets</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img src="image/portfolio.jpg" alt="Aperçu du portfolio" />
+            <h3>Portfolio personnel</h3>
+            <p>
+              Un site en HTML et CSS qui présente mon profil, mes compétences et
+              mes projets.
+            </p>
+          </article>
+          <article class="project-card">
+            <img
+              src="image/restaurant.jpg"
+              alt="Aperçu du site de restaurant"
+            />
+            <h3>Site de restaurant</h3>
+            <p>
+              Un site qui présente le menu, les spécialités, les services et les
+              contacts d’un restaurant.
+            </p>
+          </article>
+          <article class="project-card">
+            <img src="image/olive.jpg" alt="Aperçu du site du festival" />
+            <h3>Festival de l’Olive de Koura</h3>
+            <p>
+              L’histoire du festival, ses activités, les traditions locales et
+              l’olive dans la région.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <form>
+          <label for="full_name">Votre nom</label>
+          <input
+            type="text"
+            id="full_name"
+            name="full_name"
+            autocomplete="name"
+            required
+          />
+          <label for="email">Votre e-mail</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+          />
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" required></textarea>
+          <button class="btn" type="submit">Envoyer le message</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>© 2026 Mehdi Hamdani. Tous droits réservés.</footer>
+  </body>
+</html>
